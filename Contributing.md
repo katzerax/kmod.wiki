@@ -33,7 +33,7 @@ In the Godot file browser, I have organized it as:
 
 You will need to set up the autoload before you want to start developing with it. Firstly, click Project -> Project Settings -> Autoload. Set the path to `res://mods/KMod/main.gd`. Label it KMod and add it.
 
-# Exporting Cleanly (REQUIRED FOR REDISTRIBUTION OF THE MOD)
+# Exporting Cleanly
 **IMPORTANT: Exporting directly out of a decompiled version of Webfishing will force the game to bundle unecessary dependencies into the mod. This must be avoided if you plan on sharing the export with anyone.**
 
 Set up a new Godot project, in a new (separate) folder, and copy/paste the /mods/ folder from your decompiled project into this new, empty project. The directory should look like `res://mods/ModTitle/`. 
