@@ -7,6 +7,8 @@ A manual install doesn't necessarily need .NET unless you are using the optional
 
 Installing through a mod manager will include TitleAPI as a dependency automatically.
 
+*Note to Linux users: If the mod doesn't work, follow the [troubleshooting process](https://github.com/NotNite/GDWeave#troubleshootingtips) in the GDWeave install instructions. There's steps you need to do in order for mods to work.
+
 ---
 
 ## r2modman
@@ -14,9 +16,9 @@ Download the latest release of r2modman: https://github.com/ebkr/r2modmanPlus/re
 
 Download .NET 8.0: https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 
-After setting up r2modman, search for "WEBFISHING". Webfishing should appear. Load that game on whatever profile, default works. 
+After setting up r2modman, search for "WEBFISHING". Webfishing should appear. Load that game on any profile, default works. 
 
-Search for "KMod" in the mods browser section, click install, install latest with dependencies.
+Search for "KMod" in the mods browser section, click install -> install latest with dependencies.
 
 ---
 ## Gale Mod Manager
@@ -26,7 +28,7 @@ Download .NET 8.0: https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 
 After setting up gale, search for Webfishing. On the left, click on settings, and scroll down to "Override directory". Set this to your Webfishing steam install directory.
 
-Search for "KMod" in the "Browse Thunderstore Mods" page. Install with dependencies.
+Search for "KMod" in the "Browse Thunderstore Mods" page, then install with dependencies.
 
 ---
 
@@ -35,7 +37,7 @@ Download Hook Line & Sinker: https://github.com/pyoidzzz/HLSRewritten/releases/l
 
 Follow the steps to set game installation path, install .NET 8 (HLS won't know if you've installed it or not), and install GDWeave.
 
-Navigate to Available Mods in HLS, click on KMod (search for KMod if necessary), click install. It will install with TitleAPI.
+Navigate to Available Mods in HLS, click on KMod (search for KMod if necessary), and click install. It will install with TitleAPI.
 
 ---
 
@@ -49,8 +51,6 @@ Navigate to your GDWeave installation, under `/GDWeave/mods/` place the unzipped
 The file structure should look like:
 
 `/GDWeave/mods/KMod/KMod.pck`
-
-**Make sure you didn't download the source code if installing manually, but the release. I gave you a link to the release above for a reason.**
 
 ---
 
