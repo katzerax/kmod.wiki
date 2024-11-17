@@ -54,7 +54,7 @@ The file structure should look like:
 
 ---
 
-## Optional Dependencies
+# Optional Dependencies
 **KMod will work perfectly fine standalone.**
 These dependencies require .NET 8 to function. TitleAPI is bundled with mod managers, which is why I include .NET 8 in mod manager installation instructions. 
 
