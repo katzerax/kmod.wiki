@@ -1,5 +1,5 @@
 # Setting up a Developer Environment
-Much of this information was authored by [Sulayre](https://github.com/Sulayre), creator of [Lure](https://github.com/Sulayre/WebfishingLure).
+Much of the information for setting up a Developer Environment was authored by [Sulayre](https://github.com/Sulayre), creator of [Lure](https://github.com/Sulayre/WebfishingLure).
 
 Download GodotSteam 3.5.2: https://github.com/GodotSteam/GodotSteam/releases/tag/v3.21
 
