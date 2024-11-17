@@ -1,5 +1,5 @@
 ## Installation
 
-- [r2modman](./r2modman)
-- [manual](./manual)
+## [r2modman](./r2modman)
+## [manual](./manual)
 
