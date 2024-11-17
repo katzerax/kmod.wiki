@@ -1,9 +1,4 @@
-# Contributing
-I've broken this page up into sections to help you with contributing to KMod. Most of this is replicable for other gdscript mod projects. 
-
-**C# projects require a different setup and I will not be covering that.**
-
-## Setting up a Developer Environment
+# Setting up a Developer Environment
 Much of this information was authored by [Sulayre](https://github.com/Sulayre), creator of [Lure](https://github.com/Sulayre/WebfishingLure).
 
 Download GodotSteam 3.5.2: https://github.com/GodotSteam/GodotSteam/releases/tag/v3.21
@@ -22,8 +17,7 @@ This is now your developer environment. You will work on your mods under `res://
 
 To launch the game with the mod, click Project -> Project Settings -> Autoload. Set the path to that `res://mods/ModTitle/main.gd` file, set the Node Name to your ModTitle, click add, make sure its enabled.
 
-## Inserting KMod into the Developer Environment
-
+# Inserting KMod into the Developer Environment
 Download the [latest Source Code](https://github.com/katzerax/kmod/archive/refs/heads/main.zip) from GitHub. Unzip contents into a folder named "KMod". Insert said this "KMod" folder into the GodotSteam project folder. It should show up in the project as `res://mods/KMod/main.gd`. If your code is outdated from the main repository, you'll want to update it.
 
 In the Godot file browser, I have organized it as:
@@ -39,7 +33,7 @@ In the Godot file browser, I have organized it as:
 
 You will need to set up the autoload before you want to start developing with it. Firstly, click Project -> Project Settings -> Autoload. Set the path to `res://mods/KMod/main.gd`. Label it KMod and add it.
 
-## Exporting Cleanly (REQUIRED FOR REDISTRIBUTION OF THE MOD)
+# Exporting Cleanly (REQUIRED FOR REDISTRIBUTION OF THE MOD)
 **IMPORTANT: Exporting directly out of a decompiled version of Webfishing will force the game to bundle unecessary dependencies into the mod. This must be avoided if you plan on sharing the export with anyone.**
 
 Set up a new Godot project, in a new (separate) folder, and copy/paste the /mods/ folder from your decompiled project into this new, empty project. The directory should look like `res://mods/ModTitle/`. 
@@ -77,7 +71,7 @@ You can additionally add a metadata entry if you want tacklebox support. So for 
 }
 ```
 
-## Contributing to this GitHub repository
+# Contributing to this GitHub repository
 - Create a fork of the repository
 - Commit your changes to your fork (you can edit the repository in your browser by pressing `.` while on your repository page to take you to a simulated Visual Studio Code environment. From there you can make commits easily.)
 - Create a pull request so I can review the changes and merge into the main repository.
