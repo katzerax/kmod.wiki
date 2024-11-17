@@ -9,21 +9,6 @@ Installing through a mod manager will include TitleAPI as a dependency automatic
 
 ---
 
-## Manual
-Requires GDWeave https://github.com/NotNite/GDWeave
-
-Download the latest release KMod.zip file: https://github.com/katzerax/kmod/releases/latest/download/KMod.zip
-
-Navigate to your GDWeave installation, under `/GDWeave/mods/` place the unzipped folder containing the KMod.pck and manifest.json file within it.
-
-The file structure should look like:
-
-`/GDWeave/mods/KMod/KMod.pck`
-
-**Make sure you didn't download the source code if installing manually, but the release. I gave you a link to the release above for a reason.**
-
----
-
 ## r2modman
 Download the latest release of r2modman: https://github.com/ebkr/r2modmanPlus/releases/latest
 
@@ -51,6 +36,21 @@ Download Hook Line & Sinker: https://github.com/pyoidzzz/HLSRewritten/releases/l
 Follow the steps to set game installation path, install .NET 8 (HLS won't know if you've installed it or not), and install GDWeave.
 
 Navigate to Available Mods in HLS, click on KMod (search for KMod if necessary), click install. It will install with TitleAPI.
+
+---
+
+## Manual
+Requires GDWeave https://github.com/NotNite/GDWeave
+
+Download the latest release KMod.zip file: https://github.com/katzerax/kmod/releases/latest/download/KMod.zip
+
+Navigate to your GDWeave installation, under `/GDWeave/mods/` place the unzipped folder containing the KMod.pck and manifest.json file within it.
+
+The file structure should look like:
+
+`/GDWeave/mods/KMod/KMod.pck`
+
+**Make sure you didn't download the source code if installing manually, but the release. I gave you a link to the release above for a reason.**
 
 ---
 
