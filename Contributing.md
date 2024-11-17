@@ -24,9 +24,9 @@ In the Godot file browser, I have organized it as:
 
 `res://mods/KMod/`
 - Scripts/
-    - /ScriptName/
+    - ScriptName/
         - script_name.gd
-    - /NameScript/
+    - NameScript/
         - name_script.gd
 - main.gd
 - icon.png
