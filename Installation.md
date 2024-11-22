@@ -32,15 +32,6 @@ Search for "KMod" in the "Browse Thunderstore Mods" page, then install with depe
 
 ---
 
-## Hook Line & Sinker
-Download Hook Line & Sinker: https://github.com/pyoidzzz/HLSRewritten/releases/latest
-
-Follow the steps to set game installation path, install .NET 8 (HLS won't know if you've installed it or not), and install GDWeave.
-
-Navigate to Available Mods in HLS, click on KMod (search for KMod if necessary), and click install. It will install with TitleAPI.
-
----
-
 ## Manual
 Requires GDWeave https://github.com/NotNite/GDWeave
 
