@@ -45,9 +45,21 @@ The file structure should look like:
 
 ---
 
+## Rod n' Mod
+IMPORTANT NOTICE:
+Rod N' Mod currently preserves thunderstore titles without using gdweave's folder override launch arg. This *breaks* KMod's current dependency checks. See the issue here: https://github.com/katzerax/kmod/issues/1
+
+See https://github.com/nyxical420/rodnmod for installation instructions.
+
+Download .NET 8.0: https://dotnet.microsoft.com/en-us/download/dotnet/8.0
+
+TODO: Try out Rod n' Mod myself and update installation instructions further.
+
+---
+
 # Optional Dependencies
 **KMod will work perfectly fine standalone.**
-These dependencies require .NET 8 to function. TitleAPI is bundled with mod managers, which is why I include .NET 8 in mod manager installation instructions. 
+These dependencies require .NET 8 to function. TitleAPI is bundled with KMod if you install through mod managers that additionally install dependencies, which is why I include .NET 8 in mod manager installation instructions. 
 
 ### TitleAPI (Highly Recommended)
 TitleAPI allows you to see a title above my head if you see me in game. 
