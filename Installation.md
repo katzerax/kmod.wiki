@@ -53,7 +53,7 @@ See https://github.com/nyxical420/rodnmod for installation instructions.
 
 Download .NET 8.0: https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 
-TODO: Try out Rod n' Mod myself and update installation instructions further.
+Search for "KMod" and click install.
 
 ---
 
