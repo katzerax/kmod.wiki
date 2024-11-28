@@ -47,9 +47,9 @@ The file structure should look like:
 
 ## Rod n' Mod
 IMPORTANT NOTICE:
-Rod N' Mod currently preserves thunderstore titles without using gdweave's folder override launch arg. This *breaks* KMod's current dependency checks. See the issue here: https://github.com/katzerax/kmod/issues/1
+Rod N' Mod currently 'preserves' thunderstore titles without using gdweave's folder override launch arg. This *breaks* KMod's current dependency checks. See the issue here: https://github.com/katzerax/kmod/issues/1
 
-See https://github.com/nyxical420/rodnmod for installation instructions.
+See https://github.com/nyxical420/rodnmod-rewrite for installation instructions.
 
 Download .NET 8.0: https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 
