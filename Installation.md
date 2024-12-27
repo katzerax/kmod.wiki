@@ -57,7 +57,7 @@ The file structure should look like:
 
 ## Rod n' Mod
 IMPORTANT NOTICE:
-Rod N' Mod currently 'preserves' thunderstore titles without using gdweave's folder override launch arg. This *breaks* KMod's current dependency checks. See the issue here: https://github.com/katzerax/kmod/issues/1
+Rod N' Mod currently 'preserves' thunderstore titles without using gdweave's folder override launch arg. This *breaks* KMod's current dependency checks. See the issue here: https://github.com/katzerax/kmod/issues/1. It is therefore NOT OFFICIALLY SUPPORTED until either I or somebody else cares to implement support.
 
 See https://github.com/nyxical420/rodnmod-rewrite for installation instructions.
 
