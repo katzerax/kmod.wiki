@@ -40,8 +40,8 @@ If you are on linux you can still use this, just make sure to follow their guide
 Follow the steps in the client to install GDWeave and dotnet.
 
 Search "KMod" in the panel on the left and press install.
----
 
+---
 ## Manual
 Requires GDWeave https://github.com/NotNite/GDWeave
 
