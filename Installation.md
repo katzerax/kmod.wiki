@@ -31,6 +31,16 @@ After setting up gale, search for Webfishing. On the left, click on settings, an
 Search for "KMod" in the "Browse Thunderstore Mods" page, then install with dependencies.
 
 ---
+## Buoy Mod Manager
+Note: This is a fork of the now defunct Hook, Line & Sinker. Use this over HLS.
+Download the latest release of Buoy: https://github.com/FerretPaws/Buoy/releases/latest
+
+If you are on linux you can still use this, just make sure to follow their guide: https://github.com/draconiandeveloper/Buoy/blob/main/BUILD-LINUX.md
+
+Follow the steps in the client to install GDWeave and dotnet.
+
+Search "KMod" in the panel on the left and press install.
+---
 
 ## Manual
 Requires GDWeave https://github.com/NotNite/GDWeave
