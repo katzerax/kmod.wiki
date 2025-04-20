@@ -34,7 +34,7 @@ You will need to set up the autoload before you want to start developing with it
 # Exporting Cleanly
 **IMPORTANT: Exporting directly out of a decompiled version of Webfishing will force the game to bundle unecessary dependencies into the mod. This must be avoided if you plan on sharing the export with anyone.**
 
-Set up a new Godot project, in a new (separate) folder, and copy/paste the /mods/ folder from your decompiled project into this new, empty project. The directory should look like `res://mods/ModTitle/`. 
+Set up a new Godot project, in a new (separate) folder, and copy/paste the /mods/ folder (or use a symbolic link instead to make it easier!) from your decompiled project into this new, empty project. The directory should look like `res://mods/ModTitle/`. 
 
 **THIS PROJECT SHOULD NOT HAVE ANY OF THE BASE GAME/DEVELOPER ENVIRONMENT'S CODE OR ASSETS. JUST THE MODS FOLDER. ONLY EXPORT FROM THIS PROJECT.**
 
